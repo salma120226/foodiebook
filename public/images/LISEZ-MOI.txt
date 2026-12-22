@@ -1,0 +1,1 @@
+Hetti tsawer hna: couscous.jpg, harira.jpg ... (smiyat f src/plats.js)
